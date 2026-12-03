@@ -64,6 +64,7 @@ Dance poses for `sweep` come from `tools/wb/posedump.gd` (args in the POSEDUMP e
 the face springs blow up at 1/12 s steps).
 
 ## Files
+- `gd/`: Wren's Godot CLI (copy of App---build `tools/gd/`; run it there, it finds the project from its own path).
 - `setup.sh`, `wb.py`: install and the CLI.
 - `gameface.gd`, `gameface_merge.py`: copy the game's code-drawn face into the master (view-only).
 - `posedump.gd`: the game's dance poses for `wb.py sweep`.
