@@ -1,0 +1,7 @@
+# Notes (copied from App---build docs/findings/WREN.md)
+
+One record per line: id|date|area|details. The App---build bank is the master copy.
+
+W149|2026-12-03|tooling|pattern:symptom_cause_fix;finding:pip_bpy_5.3_on_py3.13_renders_Cycles_CPU_headless_in_the_sandbox(0.16s_test,master_4_views_600px_~10s);the_old_"bpy_aborts_on_any_render,download_5.2"_note_is_stale;Eevee_runs_but_~60s/frame(software_GL);strip:addons_except_cycles+gltf,pxr/MaterialX/openvdb/oslquery_bindings,assets,templates,OIDN_cuda/hip/sycl=918->802MB;trap:libhiprt,libcycles_kernel_oneapi_aot,libsycl_are_NEEDED_by_bpy/__init__.so(deleting_breaks_import);symptom:washed_out_renders;cause:grey_world_at_strength_0.6_lit_every_side_evenly(flat_shading,mean0.71_std0.20);fix:world_0.1,lights_x1.5,AgX_Punchy(std0.29,0%_clipped;Standard_view_clipped_62%);tool:tools/wb/
+
+W150|2026-12-03|tooling|pattern:symptom_cause_fix;symptom:wb_renders_washed_out_then_still_off;cause:character_rigged.blend_has_no_lights,camera_or_world,and_wb_invented_a_studio_rig(grey_world,3_area_lights,AgX)_checked_against_nothing;AgX_desaturated_the_red_suit_to_salmon;fix:wb_copies_hero3d.gd__world()(sun_1.25_rot(-38,32,0),fill_0.38_ffd7a8_rot(-10,-140,0),ambient_9fb6e8x0.55),Blender_sun=Godot_energy*pi,sRGB->linear_colours,no_shadows(visible_shadow_off),max_bounces_0,Standard_view,game+portrait_cameras(Godot(x,y,z)->Blender(x,-z,y));verified_vs_Godot_4.6.3_views/portrait:body_colours_match;caveat:faces_differ_by_design(code-drawn_eyes/brows/mustache/lips,portrait_hides_hat+hair)->judge_faces_in_Godot
